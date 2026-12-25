@@ -1,51 +1,69 @@
 # Online-Book-Store
-An online Book Store created with Python / Flask rest, MySql,Angular and Bootstrap 
-Features
-use of several data structures for optimization techniques
-A full fledged functionality with Modules like cart, wishlist, payment, order processing 
-Real time data integration from Database .
-Responsive layout for extra small, Large Medium devices and browsers(ofcourse)
-# How to run project locally
-1. Make sure you have MYSQL version 5.7 and above since it uses full text search
-2. checkout project form git 
-3. open cmd and go to root of the project
-4. execute "cd db"
-5. execute all queries from create_tables.sql
-6. on cmd go to root of project 
-7. run command "python setup.py install"
-8. run command python server.py
+
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
+
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
+
+## At a glance
+
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
+
+## Technology stack
 
 
-# Home Page
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/Home.png)
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
 
 
-# Product info to be shown when user clicks on any book from booklist
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/product-info.png)
-
-# Order page when user has ordred books after payments process
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/orderlist.png)
-
-# Cart details when user had few items in cart
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/cart-page.png)
-
-# Category implemented with full features of filtering books by category
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/category.png)
-
-# Search sort and filter 
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/sortsearch.png)
-
-# User wishlist 
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/wishlist.png)
-
-# reviews added by user for a book
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/reviews.png)
-
-# Payment process page with full validations after user fills in the shipment data  
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/payment.png)
-
-# Shipment form with validations when user clicks on checkout 
-![ScreenShot](https://raw.github.com/siddhiparkar151992/Online-Book-Store/master/screenshots/shipment.png)
+## Pages
 
 
+## API routes
 
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
